@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name – Graphic Designer</title>
+  <style>
+    body{font-family:'Segoe UI',Arial,sans-serif;margin:0;background:#111;color:#eee}
+    header{background:#000;padding:40px 20px;text-align:center}
+    header h1{margin:0;font-size:2.4em}
+    header p{margin:8px 0 0;color:#aaa}
+    section{padding:60px 20px;max-width:1000px;margin:auto}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .card{background:#1c1c1c;border-radius:8px;overflow:hidden}
+    .card img{width:100%;height:200px;object-fit:cover}
+    .card h3{margin:16px 16px 0;font-size:1.2em}
+    .card p{margin:8px 16px 24px;color:#aaa;font-size:.9em}
+    footer{text-align:center;padding:40px 20px;background:#000;font-size:.9em;color:#666}
+    a{color:#ffcc00;text-decoration:none}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p>Graphic Designer & Visual Storyteller</p>
+  </header>
+
+  <section>
+    <h2>Selected Work</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://via.placeholder.com/600x400/222/fff?text=Project+1" alt="Project 1">
+        <h3>Brand Identity – Coffee Shop</h3>
+        <p>Logo, packaging & menu design for an indie café.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/600x400/222/fff?text=Project+2" alt="Project 2">
+        <h3>Event Poster Series</h3>
+        <p>Three-screenprint posters for a music festival.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/600x400/222/fff?text=Project+3" alt="Project 3">
+        <h3>UI/UX – Finance App</h3>
+        <p>User interface & prototype for a budgeting app.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>About & Contact</h2>
+    <p>
+      I’m a graphic designer passionate about bold visuals and clear communication.
+      <br><br>
+      <a href="mailto:you@email.com">you@email.com</a> | 
+      <a href="https://behance.net/yourname" target="_blank">Behance</a> | 
+      <a href="https://instagram.com/yourname" target="_blank">Instagram</a>
+    </p>
+  </section>
+
+  <footer>
+    © <span id="yr"></span> Your Name. Built with ❤️ and GitHub Pages.
+  </footer>
+  <script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+</body>
+</html>
